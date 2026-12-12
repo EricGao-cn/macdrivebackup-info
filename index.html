@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>MacDriveBackup for macOS</title>
+<style>
+:root{--bg:#f9faf8;--fg:#162d31;--sub:#405857;--rule:#d5ded9;--accent:#066855}
+@media(prefers-color-scheme:dark){:root{--bg:#102523;--fg:#f4faf7;--sub:#c5d3cd;--rule:#3c514f;--accent:#86e2c3}}
+*{box-sizing:border-box}body{margin:auto;max-width:48rem;padding:0 1.5rem;background:var(--bg);color:var(--fg);font:1.056rem/1.65 system-ui,-apple-system,sans-serif}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap;font-size:.91rem;padding:1.5rem 0;border-bottom:1px solid var(--rule)}
+header a:first-child{font-weight:670;color:var(--fg);text-decoration:none}a{color:var(--accent);text-underline-offset:.2em}
+main{margin:clamp(2.3rem,7vw,5rem) 0 3.5rem}h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.09;letter-spacing:-.045em;margin:.65rem 0 1.4rem}
+h2{font-size:1.22rem;letter-spacing:-.02em;margin:2.1rem 0 .5rem}p{color:var(--sub);margin:.35rem 0 1rem}strong{color:var(--fg)}
+.small{color:var(--accent);font-weight:650;font-size:.79rem;letter-spacing:.1em;text-transform:uppercase}.lead{font-size:1.2rem;line-height:1.55}footer{border-top:1px solid var(--rule);border-bottom:0;color:var(--sub);padding-bottom:3rem}code{font-size:.96em}
+</style></head>
+<body><header><a href="./">MacDriveBackup</a><a href="privacy.html">Privacy policy</a></header>
+<main><div class="small">Personal backup utility for macOS</div>
+<h1>MacDriveBackup</h1>
+<p class="lead">MacDriveBackup creates encrypted, versioned backups of selected Mac folders in the Google Drive account you choose.</p>
+<h2>How backups work</h2>
+<p>A background task runs on the Mac. Restic encrypts file contents and metadata locally. Rclone transfers the encrypted backup to a dedicated folder in your own Drive. Later backups reuse data already stored there.</p>
+<h2>Why Google access is needed</h2>
+<p>The app requests the <code>drive.file</code> permission to create and update its backup files, read them for verification and recovery, and remove expired backup data. It does not request full Drive access.</p>
+<h2>Recovery and control</h2>
+<p>Keep a separate copy of your recovery password. You need that password and access to your backup to restore files. You can pause the local task and revoke Google access at any time.</p>
+<p>This is a personal utility. There is no hosted backup service, public registration or sign-in on this website. See the <a href="privacy.html">privacy policy</a> for information on retention and deletion.</p></main>
+<footer><span>MacDriveBackup for macOS</span><a href="https://myaccount.google.com/connections">Manage Google access</a></footer></body></html>
